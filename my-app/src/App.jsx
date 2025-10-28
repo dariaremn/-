@@ -1,17 +1,12 @@
 import React from "react";
-import UserList from "./UserList";
+import Statistics from "./Statistics";
+import data from "./data.json";
 
 function App() {
-  const users = [
-    { name: "Оля", age: 22, city: "Київ" },
-    { name: "Максим", age: 28, city: "Львів" },
-    { name: "Софія", age: 19, city: "Одеса" },
-  ];
-
   return (
     <div>
-      <h1>Список користувачів</h1>
-      <UserList users={users} />
+      <Statistics title="Upload stats" stats={data} />
+      <Statistics stats={data} /> 
     </div>
   );
 }

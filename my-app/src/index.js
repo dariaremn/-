@@ -6,13 +6,15 @@ import reportWebVitals from './reportWebVitals';
 import Container from './User';
 import UserList from './UserList';
 import User from './User';
+import Statistics from '../Statistics';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
 <UserList></UserList>
 <App>
-  <User></User>
+<App></App>
+<Statistics></Statistics>
 </App>
 
   </React.StrictMode>
